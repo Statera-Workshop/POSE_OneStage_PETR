@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_petr_model.pth",
+      "run": "pp_petr",
+      "sha256": "45952f6b469517a23033e19e1187bcb191f1c7e071b2bced3c402139065aad03",
+      "mb": 12.2
+    }
+  ]
+}

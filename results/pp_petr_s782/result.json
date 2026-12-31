@@ -1,0 +1,31 @@
+{
+  "model": "pp_petr_s782",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "joint_F1",
+  "value": 0.9166327775518504,
+  "baseline": 0.6721537209739,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7722
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 04:02:11",
+  "extra": {
+    "params": 3035477,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 782,
+    "bs": 16,
+    "simple_reference": 0.6721537209739,
+    "train_min": 9.8,
+    "peak_vram_gb": 1.1,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.7376639660199484,
+  "last10_loss": 0.6154390332599481,
+  "steps": 12000,
+  "gpu_h": 0.164,
+  "end": "2026-12-31 04:12:02"
+}

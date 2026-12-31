@@ -1,0 +1,31 @@
+{
+  "model": "pp_petr_s784",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "joint_F1",
+  "value": 0.9494273017462602,
+  "baseline": 0.6720911310008136,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7721
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 06:50:23",
+  "extra": {
+    "params": 3035477,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 784,
+    "bs": 16,
+    "simple_reference": 0.6720911310008136,
+    "train_min": 9.8,
+    "peak_vram_gb": 1.1,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.436033751765887,
+  "last10_loss": 0.48365546914438406,
+  "steps": 12000,
+  "gpu_h": 0.164,
+  "end": "2026-12-31 07:00:12"
+}
